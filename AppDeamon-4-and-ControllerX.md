@@ -74,9 +74,11 @@ CHANGE_ME: (name of your controller - "living_room_controler"):
 Open hassio and go to **Supervisor** -> In the Add-ons section you should see AppDeamon 4, please open it and restart it once more.
 After successful restart you should see:
 
+```
 2020-03-22 17:59:37.717290 INFO AppDaemon: Initializing app living_room_controller using class E1743Controller from module controllerx
 2020-03-22 17:59:38.068740 INFO living_room_: ControllerX v2.4.3
 2020-03-22 17:59:38.087192 INFO AppDaemon: App initialization complete 
+```
 
 This is final step, you should be able to control your lights with help of ControllerX!
 Enjoy!
